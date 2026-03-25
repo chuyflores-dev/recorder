@@ -2,6 +2,8 @@
 
 A Claude Code skill for recording terminal sessions. Captures Claude Code demos via tmux + asciinema and converts them to GIF or MP4.
 
+![Demo](assets/demo.gif)
+
 ## Features
 
 - Record terminal sessions from inside Claude Code
