@@ -1,0 +1,13 @@
+# Recordings output
+.claude/recordings/
+
+# State files
+.recorder_state
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
